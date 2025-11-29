@@ -1,0 +1,353 @@
+/* =========================================================
+   SHARED SITE STYLES  (your group's original CSS)
+   ========================================================= */
+
+:root {
+  --gw-blue: #004165;
+  --gw-blue-700: #01324c;
+  --gw-buff: #e6d2b5;
+  --panel: #f7f9fb;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  color: #1f2937;
+  background: #fff;
+}
+
+/* Banner */
+.banner {
+  display: flex;
+  width: 100%;
+  height: 350px;
+}
+.banner img {
+  width: 50%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Navigation */
+nav {
+  display: flex;
+  justify-content: center;
+  background: var(--gw-blue);
+  padding: 10px 0;
+}
+nav a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 22px;
+  font-weight: 700;
+}
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Header & Content */
+.wrap {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 28px 16px;
+}
+
+h1 {
+  color: var(--gw-blue);
+  font-size: 2rem;
+  margin-bottom: 0.35rem;
+}
+
+.sub {
+  color: #6b7280;
+  margin-bottom: 8px;
+}
+
+.desc {
+  color: #374151;
+  font-size: 1.05rem;
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+.cta {
+  display: flex;
+  gap: 16px;
+  margin-top: 18px;
+}
+
+/* Buttons */
+.btn {
+  padding: 12px 20px;
+  border-radius: 10px;
+  font-weight: 700;
+  text-decoration: none;
+  display: inline-block;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background: var(--gw-blue);
+  color: #fff;
+}
+.btn-primary:hover {
+  background: var(--gw-blue-700);
+}
+
+.btn-outline {
+  border: 2px solid var(--gw-blue);
+  color: var(--gw-blue);
+}
+.btn-outline:hover {
+  background: #eef6fb;
+}
+
+/* Cards */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 26px;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  padding: 18px;
+}
+.card h3 {
+  color: var(--gw-blue);
+  margin-bottom: 0.35rem;
+}
+.card p {
+  color: #4b5563;
+}
+.card a {
+  display: inline-block;
+  margin-top: 10px;
+  font-weight: 700;
+  color: var(--gw-blue);
+  text-decoration: none;
+}
+.card a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+footer {
+  margin-top: 44px;
+  background: #f9fafb;
+  border-top: 2px solid var(--gw-buff);
+  padding: 14px;
+  text-align: center;
+  color: #374151;
+}
+
+/* Login button */
+.login {
+  position: fixed;
+  top: 12px;
+  right: 16px;
+  background: var(--gw-blue);
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-weight: 700;
+}
+.login:hover {
+  background: var(--gw-blue-700);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .banner {
+    height: 350px;
+  }
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* =========================================================
+   =================  YOUR NEW STYLES  ======================
+   Mentor Log Page — matches GW Blue visual system
+   ========================================================= */
+
+/* General container alignment */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+/* Header bar for your page */
+.site-header {
+  background: var(--gw-blue);
+  color: #fff;
+  padding: 14px 0;
+  margin-bottom: 24px;
+}
+.site-header .brand {
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+.nav-links a {
+  color: #fff;
+  margin-left: 22px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+/* Panels (the soft gray-blue card sections) */
+.panel {
+  background: var(--panel);
+  border-radius: 14px;
+  padding: 22px;
+  margin-top: 24px;
+}
+
+/* Grid layout for form fields */
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+@media(max-width: 800px) {
+  .grid-2,
+  .grid-3 {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Form elements */
+.form-group label {
+  font-weight: 600;
+  color: #1f2937;
+  display: block;
+  margin-bottom: 4px;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 9px 10px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font-size: 0.95rem;
+}
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid var(--gw-blue);
+}
+
+/* Action row inside form */
+.actions {
+  display: flex;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+/* Hint text under form */
+.hint {
+  font-size: 0.85rem;
+  color: #6b7280;
+  margin-top: 10px;
+}
+
+/* Summary stats cards */
+.cards .card-kicker {
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  color: #6b7280;
+  margin-bottom: 4px;
+}
+.cards .card-value {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--gw-blue);
+}
+
+/* Table styles */
+.table-wrap {
+  overflow-x: auto;
+  margin-top: 12px;
+}
+
+.log-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+}
+.log-table th {
+  background: #eef6fb;
+  text-align: left;
+  padding: 10px;
+  font-weight: 700;
+  color: var(--gw-blue);
+}
+.log-table td {
+  border-bottom: 1px solid #e5e7eb;
+  padding: 10px;
+}
+.log-table tr:hover {
+  background: #f9fafb;
+}
+
+/* Chips for status */
+.chip {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  background: #e5e7eb;
+}
+.chip.ok {
+  background: #dcfce7;
+  color: #166534;
+}
+.chip.warn {
+  background: #fef3c7;
+  color: #92400e;
+}
+.chip.bad {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.tiny {
+  font-size: 0.8rem;
+}
+.muted {
+  color: #6b7280;
+}
+
+.btn.tiny {
+  padding: 6px 10px;
+  font-size: 0.75rem;
+  border-radius: 6px;
+}
+.btn.danger {
+  background: #b91c1c;
+  color: #fff;
+}
+.btn.danger:hover {
+  background: #7f1d1d;
+}

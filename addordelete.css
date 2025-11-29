@@ -1,0 +1,162 @@
+/* ----------------------------------------------------
+   BRAND COLORS (same as your other pages)
+---------------------------------------------------- */
+:root{
+  --ink:#0f172a;
+  --muted:#64748b;
+  --brand:#0b466a;
+  --brand-dark:#0a3550;
+  --brand-light:#0f5d86;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(0,0,0,.08), 0 2px 8px rgba(0,0,0,.06);
+}
+
+/* ----------------------------------------------------
+   GLOBAL
+---------------------------------------------------- */
+body {
+  margin: 0;
+  background: #f4f6f9;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Inter, Arial, sans-serif;
+  color: var(--ink);
+
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 130px;
+}
+
+/* ----------------------------------------------------
+   HEADER
+---------------------------------------------------- */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: #fff;
+  padding: 16px 40px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--brand);
+}
+
+nav {
+  display: flex;
+  gap: 16px;
+}
+
+nav a {
+  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: 10px;
+
+  background: var(--brand-light);
+  color: white;
+  font-weight: 600;
+
+  transition: 0.2s;
+}
+
+nav a:hover {
+  background: var(--brand-dark);
+}
+
+/* ----------------------------------------------------
+   DASHBOARD CARD
+---------------------------------------------------- */
+.mentor-section {
+  background: #fff;
+  padding: 40px;
+  width: 90%;
+  max-width: 700px;
+
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  text-align: center;
+}
+
+.mentor-section h1 {
+  font-size: 32px;
+  font-weight: 800;
+  color: var(--brand);
+  margin-bottom: 22px;
+}
+
+/* ----------------------------------------------------
+   BUTTONS
+---------------------------------------------------- */
+.btn {
+  padding: 10px 20px;
+  border: none;
+  font-weight: 700;
+  font-size: 15px;
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn.add {
+  background: var(--brand-light);
+  color: #fff;
+}
+
+.btn.add:hover {
+  background: var(--brand-dark);
+}
+
+.btn.remove {
+  background: #c52834;
+  color: #fff;
+}
+
+.btn.remove:hover {
+  background: #9c1f29;
+}
+
+.button-container {
+  margin-bottom: 28px;
+}
+
+/* ----------------------------------------------------
+   MENTEE LIST
+---------------------------------------------------- */
+.mentee-heading {
+  text-align: left;
+  color: var(--brand);
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.mentee-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.mentee-card {
+  background: #fff;
+  padding: 16px 20px;
+
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.mentee-name {
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--ink);
+}
